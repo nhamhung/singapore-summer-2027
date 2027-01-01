@@ -1,0 +1,146 @@
+<?xml version='1.0' encoding='utf-8'?>
+<kml xmlns="http://www.opengis.net/kml/2.2"><Document><name>Singapore • 08–14/07/2027</name><Style id="day1"><IconStyle><color>ffC06515</color><scale>1.1</scale><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style><Style id="day2"><IconStyle><color>ff7B8900</color><scale>1.1</scale><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style><Style id="day3"><IconStyle><color>ffB53482</color><scale>1.1</scale><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style><Style id="day4"><IconStyle><color>ff2F2FD3</color><scale>1.1</scale><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style><Style id="day5"><IconStyle><color>ff007EE6</color><scale>1.1</scale><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style><Style id="day6"><IconStyle><color>ffAA8200</color><scale>1.1</scale><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style><Style id="day7"><IconStyle><color>ff5714AD</color><scale>1.1</scale><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style><Folder><name>Ngày 1 • 08/07/2027 • Khởi hành &amp; Khám phá khu Katong</name><Placemark><name>1.1 · Changi Airport</name><description>Ngày 1 • 08/07/2027 • Khởi hành &amp; Khám phá khu Katong
+
+Điểm tham chiếu chung tại sân bay. Xác nhận nhà ga theo chuyến bay.
+
+Sáng • Làm thủ tục nhập cảnh và lấy hành lý
+
+Nhập cảnh tại Changi</description><styleUrl>#day1</styleUrl><Point><coordinates>103.98944,1.35917,0</coordinates></Point></Placemark><Placemark><name>1.2 · Jewel Changi Airport</name><description>Ngày 1 • 08/07/2027 • Khởi hành &amp; Khám phá khu Katong
+
+Sáng • Tham quan sân bay Changi và khu mua sắm Jewel
+
+Jewel Changi Airport (thác Rain Vortex)</description><styleUrl>#day1</styleUrl><Point><coordinates>103.98968,1.36022,0</coordinates></Point></Placemark><Placemark><name>1.3 · Village Hotel Katong</name><description>Ngày 1 • 08/07/2027 • Khởi hành &amp; Khám phá khu Katong
+
+25 Marine Parade Road. Khách sạn của đoàn trong chuyến đi.
+
+Chiều • Nhận phòng khách sạn và nghỉ ngơi
+
+Khách sạn (Village Hotel Katong)</description><styleUrl>#day1</styleUrl><Point><coordinates>103.9029408,1.3037177,0</coordinates></Point></Placemark><Placemark><name>1.4 · Marine Parade MRT</name><description>Ngày 1 • 08/07/2027 • Khởi hành &amp; Khám phá khu Katong
+
+Ăn tối gần khách sạn và nghỉ ngơi.
+
+Chiều • Đi bộ ra ga Marine Parade, tìm hiểu cách xem bản đồ tàu điện ngầm và chọn tuyến đi đến các điểm tham quan
+
+Ga Marine Parade</description><styleUrl>#day1</styleUrl><Point><coordinates>103.905,1.3025,0</coordinates></Point></Placemark></Folder><Folder><name>Ngày 2 • 09/07/2027 • Trải nghiệm đời sống du học sinh</name><Placemark><name>2.1 · NUS • University Town</name><description>Ngày 2 • 09/07/2027 • Trải nghiệm đời sống du học sinh
+
+Ăn trưa tại căng tin trường, tìm hiểu một ngày đi học của sinh viên NUS. Xác nhận lịch tham quan với trường.
+
+Sáng • Tham quan Đại học Quốc gia Singapore (NUS), khu tự học và sinh hoạt của sinh viên tại University Town
+
+NUS University Town</description><styleUrl>#day2</styleUrl><Point><coordinates>103.772797,1.305986,0</coordinates></Point></Placemark><Placemark><name>2.2 · Science Centre Singapore</name><description>Ngày 2 • 09/07/2027 • Trải nghiệm đời sống du học sinh
+
+Chiều • Tham quan Trung tâm Khoa học Singapore, trải nghiệm các trò chơi và thí nghiệm khoa học
+
+Science Centre Singapore</description><styleUrl>#day2</styleUrl><Point><coordinates>103.735601,1.333201,0</coordinates></Point></Placemark><Placemark><name>2.3 · Village Hotel Katong • Global Perspective</name><description>Ngày 2 • 09/07/2027 • Trải nghiệm đời sống du học sinh
+
+Tối • 📚 Ăn tối và lớp Global Perspective (19h–20h30)
+- Tìm hiểu học sinh Singapore học gì ở trường và tham gia các hoạt động ngoại khóa nào
+- Nghe các anh chị du học sinh chia sẻ kinh nghiệm học tiếng Anh, kết bạn và làm quen với cách học ở Singapore
+
+Khách sạn • Dự kiến giao lưu với người Singapore và du học sinh Việt Nam</description><styleUrl>#day2</styleUrl><Point><coordinates>103.9029408,1.3037177,0</coordinates></Point></Placemark></Folder><Folder><name>Ngày 3 • 10/07/2027 • Trải nghiệm Khoa học &amp; Nghệ thuật tại Marina Bay</name><Placemark><name>3.1 · Marina Bay Sands • SkyPark</name><description>Ngày 3 • 10/07/2027 • Trải nghiệm Khoa học &amp; Nghệ thuật tại Marina Bay
+
+Sáng • Ngắm vịnh Marina Bay, tìm hiểu quá trình lấn biển để xây dựng khu đô thị mới
+
+Marina Bay Sands SkyPark hoặc đi dạo ven vịnh</description><styleUrl>#day3</styleUrl><Point><coordinates>103.86116,1.28492,0</coordinates></Point></Placemark><Placemark><name>3.2 · ArtScience Museum</name><description>Ngày 3 • 10/07/2027 • Trải nghiệm Khoa học &amp; Nghệ thuật tại Marina Bay
+
+Sáng • Tham quan Bảo tàng Khoa học và Nghệ thuật, trải nghiệm các tác phẩm nghệ thuật tương tác
+
+ArtScience Museum</description><styleUrl>#day3</styleUrl><Point><coordinates>103.85923,1.28614,0</coordinates></Point></Placemark><Placemark><name>3.3 · Marina Bay • Giao lưu cựu sinh viên</name><description>Ngày 3 • 10/07/2027 • Trải nghiệm Khoa học &amp; Nghệ thuật tại Marina Bay
+
+Mốc tham khảo tại ga Bayfront. Chưa chốt nhà hàng.
+
+Trưa • 📚 Ăn trưa và lớp Global Perspective
+- Giao lưu với các anh chị cựu sinh viên Việt Nam tại NUS, NTU, SMU và SUTD
+- Tìm hiểu lý do các anh chị chọn ngành, các môn học yêu thích và những đồ án thú vị ở đại học
+
+Khu Marina Bay • Dự kiến mời các anh chị học các ngành khác nhau</description><styleUrl>#day3</styleUrl><Point><coordinates>103.85944,1.2825,0</coordinates></Point></Placemark><Placemark><name>3.4 · Gardens by the Bay</name><description>Ngày 3 • 10/07/2027 • Trải nghiệm Khoa học &amp; Nghệ thuật tại Marina Bay
+
+Chiều • Đi bộ sang Gardens by the Bay, khám phá các khu vườn và tìm hiểu cách Singapore đưa cây xanh vào giữa trung tâm thành phố
+
+Gardens by the Bay</description><styleUrl>#day3</styleUrl><Point><coordinates>103.86201,1.28256,0</coordinates></Point></Placemark><Placemark><name>3.5 · Satay by the Bay</name><description>Ngày 3 • 10/07/2027 • Trải nghiệm Khoa học &amp; Nghệ thuật tại Marina Bay
+
+Tối • Ăn tối tại khu ẩm thực Satay by the Bay
+
+Satay by the Bay</description><styleUrl>#day3</styleUrl><Point><coordinates>103.868572,1.28248,0</coordinates></Point></Placemark><Placemark><name>3.6 · Supertree Grove</name><description>Ngày 3 • 10/07/2027 • Trải nghiệm Khoa học &amp; Nghệ thuật tại Marina Bay
+
+Tối • Xem biểu diễn âm thanh và ánh sáng tại khu Supertree Grove
+
+Gardens by the Bay</description><styleUrl>#day3</styleUrl><Point><coordinates>103.86394,1.282,0</coordinates></Point></Placemark></Folder><Folder><name>Ngày 4 • 11/07/2027 • Khám phá quy hoạch đô thị &amp; Môi trường làm việc tại Singapore</name><Placemark><name>4.1 · Singapore City Gallery • Đóng cửa Chủ Nhật</name><description>Ngày 4 • 11/07/2027 • Khám phá quy hoạch đô thị &amp; Môi trường làm việc tại Singapore
+
+Không vào được ngày 11/07. Chỉ dùng làm mốc bên ngoài nếu chưa đổi lịch. https://www.ura.gov.sg/get-involved/singapore-city-gallery/visit/
+
+Sáng • Tham quan mô hình thu nhỏ của Singapore, tìm hiểu cách bố trí các khu dân cư, trường học, công viên và hệ thống tàu điện ngầm</description><styleUrl>#day4</styleUrl><Point><coordinates>103.845139,1.2798389,0</coordinates></Point></Placemark><Placemark><name>4.2 · Maxwell Food Centre</name><description>Ngày 4 • 11/07/2027 • Khám phá quy hoạch đô thị &amp; Môi trường làm việc tại Singapore
+
+Trưa • Ăn trưa tại khu ẩm thực Maxwell, thưởng thức các món ăn địa phương
+
+Maxwell Food Centre</description><styleUrl>#day4</styleUrl><Point><coordinates>103.8447473,1.2803315,0</coordinates></Point></Placemark><Placemark><name>4.3 · Telok Ayer → Raffles Place</name><description>Ngày 4 • 11/07/2027 • Khám phá quy hoạch đô thị &amp; Môi trường làm việc tại Singapore
+
+Bắt đầu từ khu vực ga Telok Ayer.
+
+Chiều • Đi bộ từ khu phố cổ Telok Ayer đến khu trung tâm tài chính, ngắm các tòa nhà văn phòng của các ngân hàng và tập đoàn đa quốc gia
+
+Telok Ayer → Raffles Place</description><styleUrl>#day4</styleUrl><Point><coordinates>103.84827,1.28206,0</coordinates></Point></Placemark><Placemark><name>4.4 · Boat Quay</name><description>Ngày 4 • 11/07/2027 • Khám phá quy hoạch đô thị &amp; Môi trường làm việc tại Singapore
+
+Chiều • Tham quan khu vực ven sông Singapore, tìm hiểu quá trình chuyển đổi từ bến cảng cũ thành khu ăn uống và vui chơi
+
+Boat Quay</description><styleUrl>#day4</styleUrl><Point><coordinates>103.8495111,1.2868472,0</coordinates></Point></Placemark><Placemark><name>4.5 · Raffles Place • Global Perspective &amp; AI</name><description>Ngày 4 • 11/07/2027 • Khám phá quy hoạch đô thị &amp; Môi trường làm việc tại Singapore
+
+Mốc tham khảo tại ga MRT. Chưa chốt địa điểm giao lưu.
+
+Chiều • 📚 Lớp Global Perspective &amp; AI (16h–17h30)
+- Nghe các anh chị đang làm việc tại Singapore chia sẻ một ngày đi làm, ngành đã học và công việc hiện tại
+- Tìm hiểu cách các anh chị sử dụng AI trong công việc. Ăn tối ven sông sau buổi giao lưu
+
+Dự kiến mời các anh chị làm trong lĩnh vực tài chính, công nghệ và kiến trúc tại Singapore</description><styleUrl>#day4</styleUrl><Point><coordinates>103.85139,1.28389,0</coordinates></Point></Placemark></Folder><Folder><name>Ngày 5 • 12/07/2027 • Khám phá văn hóa Singapore &amp; Giao lưu với bạn bè Đông Nam Á</name><Placemark><name>5.1 · Joo Chiat • Koon Seng Road</name><description>Ngày 5 • 12/07/2027 • Khám phá văn hóa Singapore &amp; Giao lưu với bạn bè Đông Nam Á
+
+Gợi ý ngắm dãy nhà từ đường phố.
+
+Sáng • Tham quan khu phố Joo Chiat với những dãy nhà nhiều màu sắc, tìm hiểu văn hóa Peranakan ở Singapore
+
+Joo Chiat + Katong</description><styleUrl>#day5</styleUrl><Point><coordinates>103.902435,1.310158,0</coordinates></Point></Placemark><Placemark><name>5.2 · East Coast Park • Parkland Green</name><description>Ngày 5 • 12/07/2027 • Khám phá văn hóa Singapore &amp; Giao lưu với bạn bè Đông Nam Á
+
+Mốc picnic gợi ý. Đạp xe hoặc đi dạo ven biển, tìm hiểu các hoạt động vui chơi cuối tuần của người dân Singapore
+
+Trưa • Ăn picnic và nghỉ ngơi cùng các bạn bên bờ biển
+
+East Coast Park</description><styleUrl>#day5</styleUrl><Point><coordinates>103.90695,1.29963,0</coordinates></Point></Placemark><Placemark><name>5.3 · Village Hotel Katong • Giao lưu ASEAN</name><description>Ngày 5 • 12/07/2027 • Khám phá văn hóa Singapore &amp; Giao lưu với bạn bè Đông Nam Á
+
+Tối • 📚 Ăn tối và lớp Global Perspective (19h–20h30)
+- Giao lưu bằng tiếng Anh với các anh chị đến từ Đông Nam Á hoặc quốc tế
+- Nghe các anh chị kể về thời đi học, cơ hội du học và cách các anh chị tìm được công việc mình yêu thích
+
+Khách sạn • Dự kiến giao lưu trực tiếp hoặc online</description><styleUrl>#day5</styleUrl><Point><coordinates>103.9029408,1.3037177,0</coordinates></Point></Placemark></Folder><Folder><name>Ngày 6 • 13/07/2027 • Vui chơi &amp; Khám phá đảo Sentosa</name><Placemark><name>6.1 · VivoCity • Sentosa Express</name><description>Ngày 6 • 13/07/2027 • Vui chơi &amp; Khám phá đảo Sentosa
+
+Chiều về ăn tối và mua quà ở VivoCity.
+
+Sáng • Đi tàu điện ngầm đến VivoCity, sau đó đi tàu trên cao sang đảo Sentosa
+
+HarbourFront → VivoCity → Sentosa Express</description><styleUrl>#day6</styleUrl><Point><coordinates>103.82344,1.26518,0</coordinates></Point></Placemark><Placemark><name>6.2 · Universal Studios Singapore • Trước cổng</name><description>Ngày 6 • 13/07/2027 • Vui chơi &amp; Khám phá đảo Sentosa
+
+Ăn trưa tại Resorts World Sentosa.
+
+Sáng • Tham quan và chụp ảnh tại khu vực quả địa cầu trước cổng Universal Studios Singapore
+
+Resorts World Sentosa</description><styleUrl>#day6</styleUrl><Point><coordinates>103.821277,1.256525,0</coordinates></Point></Placemark><Placemark><name>6.3 · Beach Station</name><description>Ngày 6 • 13/07/2027 • Vui chơi &amp; Khám phá đảo Sentosa
+
+Chiều • Đi tàu đến Beach Station, đi bộ ra bãi biển Palawan
+
+Beach Station → Palawan Beach</description><styleUrl>#day6</styleUrl><Point><coordinates>103.81791,1.25146,0</coordinates></Point></Placemark><Placemark><name>6.4 · Palawan Beach</name><description>Ngày 6 • 13/07/2027 • Vui chơi &amp; Khám phá đảo Sentosa
+
+Trở về VivoCity sau khi vui chơi.
+
+Chiều • Vui chơi trên bãi biển và tham gia các trò chơi tập thể cùng các bạn
+
+Palawan Beach</description><styleUrl>#day6</styleUrl><Point><coordinates>103.8225374,1.2482777,0</coordinates></Point></Placemark></Folder><Folder><name>Ngày 7 • 14/07/2027 • Chia sẻ trải nghiệm &amp; Trở về Việt Nam</name><Placemark><name>7.1 · Village Hotel Katong • Tổng kết</name><description>Ngày 7 • 14/07/2027 • Chia sẻ trải nghiệm &amp; Trở về Việt Nam
+
+Trò chuyện cùng thầy cô về những trường đại học, ngành học và công việc các em thấy thú vị sau chuyến đi. Thầy cô giải đáp thắc mắc về du học Singapore và gợi ý các môn học, câu lạc bộ các em có thể thử khi về Việt Nam. Ăn trưa và check-out khách sạn
+
+Sáng • Ăn sáng cùng các bạn, xem lại ảnh và chia sẻ những kỷ niệm đáng nhớ nhất trong chuyến đi
+
+Khách sạn</description><styleUrl>#day7</styleUrl><Point><coordinates>103.9029408,1.3037177,0</coordinates></Point></Placemark><Placemark><name>7.2 · Changi Airport → Nội Bài</name><description>Ngày 7 • 14/07/2027 • Chia sẻ trải nghiệm &amp; Trở về Việt Nam
+
+Mốc sân bay chung. Xem vé để xác nhận nhà ga và giờ bay.
+
+Chiều • Bay về Việt Nam (sân bay Nội Bài)
+
+Chuyến bay về Hà Nội</description><styleUrl>#day7</styleUrl><Point><coordinates>103.98944,1.35917,0</coordinates></Point></Placemark></Folder></Document></kml>
