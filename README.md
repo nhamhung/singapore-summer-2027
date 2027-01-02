@@ -1,6 +1,6 @@
 # Singapore Summer 2027
 
-Interactive Vietnamese itinerary for 8–14 July 2027 with seven daily maps, 27 stops, guest sessions and Google Maps directions.
+Interactive Vietnamese itinerary for 8–16 July 2027 with nine daily maps, 34 stops, guest sessions and Google Maps directions.
 
 [Open the public map](https://nhamhung.github.io/singapore-summer-2027/)
 
@@ -14,7 +14,7 @@ From the repository root run `python3 -m http.server 8000 --bind 127.0.0.1 --dir
 
 - Edit the stops, descriptions and transfer estimates in `dist/data.js`. Coordinates use longitude first.
 - Update the day labels and map logic in `dist/trip.js` and the layout in `dist/index.html`.
-- Keep the downloadable `dist/trip.kml` in sync when changing the itinerary. Google Sheets and the separate ChatGPT site do not sync automatically with this repository.
+- Keep the KML, daily ZIP and PDF in sync when changing the itinerary. Google Sheets and the separate ChatGPT site do not sync automatically with this repository.
 
 Dotted lines show visit order. Travel times are estimates. Check venue opening hours and meeting points before travel.
 

@@ -1,9 +1,9 @@
-const $=s=>document.querySelector(s),colors=['#163954','#1b65c4','#087662','#793faf','#be3e39','#af5708','#007894','#a52d6b'],short=['Changi · Katong','NUS · Science Centre','Marina Bay · Gardens by the Bay','Maxwell · Raffles Place · Boat Quay','Joo Chiat · East Coast Park','VivoCity · Sentosa · Palawan','Katong · Changi'],week=['Thứ Năm','Thứ Sáu','Thứ Bảy','Chủ Nhật','Thứ Hai','Thứ Ba','Thứ Tư'];
+const $=s=>document.querySelector(s),colors=["#163954", "#1b65c4", "#087662", "#793faf", "#be3e39", "#af5708", "#007894", "#a52d6b", "#5843a0", "#436325"],short=days.map(d=>d.short),week=["Thứ Năm", "Thứ Sáu", "Thứ Bảy", "Chủ Nhật", "Thứ Hai", "Thứ Ba", "Thứ Tư", "Thứ Năm", "Thứ Sáu"];
 const map=L.map('map',{zoomControl:false,zoomSnap:.1,maxZoom:19,minZoom:9,center:[1.3,103.84],zoom:11,attributionControl:false});L.control.zoom({position:'topright',zoomInTitle:'Phóng to',zoomOutTitle:'Thu nhỏ'}).addTo(map);L.control.attribution({prefix:false}).addTo(map);
 L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).on('tileerror',()=>$('#err').hidden=false).on('tileload',()=>$('#err').hidden=true).addTo(map);
 let layer=L.layerGroup().addTo(map),lines=L.layerGroup().addTo(map),day=0,bounds,markers=[];
 const date=i=>week[i]+' · '+String(i+8).padStart(2,'0')+'/07',xy=p=>[p.y,p.x];
-$('nav').innerHTML=colors.map((c,n)=>'<button style="--c:'+c+'">'+(n?'<i></i>Ngày '+n:'Cả tuần')+'</button>').join('');
+$('nav').innerHTML=colors.map((c,n)=>'<button style="--c:'+c+'">'+(n?'<i></i>Ngày '+n:'Tất cả')+'</button>').join('');
 const buttons=[...$('nav').children];buttons.forEach((b,i)=>b.onclick=()=>show(i));
 function fit(){map.closePopup();map.invalidateSize({pan:false});map.fitBounds(bounds,{paddingTopLeft:[31,59],paddingBottomRight:[47,36],animate:false,maxZoom:16});spread()}
 $('#fit').onclick=fit;
@@ -23,14 +23,14 @@ function show(n){
  day=n;map.closePopup();layer.clearLayers();lines.clearLayers();markers=[];bounds=L.latLngBounds([]);const i=n-1,d=days[i],list=$('#items');
  buttons.forEach((b,k)=>b.setAttribute('aria-pressed',k===n));buttons[n].scrollIntoView({block:'nearest',inline:'nearest'});
  document.body.style.setProperty('--c',colors[n]);list.replaceChildren();
- $('.intro').innerHTML=n?'<div class="meta">'+date(i)+' · '+d.points.length+' điểm dừng</div><h2>'+d.title+'</h2><p class="caption">Chọn điểm để xem chỉ đường. Thời gian di chuyển ước tính, chưa gồm thời gian chờ.</p>':'<div class="meta">7 NGÀY &nbsp; / &nbsp; 27 ĐIỂM DỪNG</div><h2>Lịch trình dự kiến</h2><p class="caption">Chọn một ngày để xem từng điểm dừng. Đường nét đứt minh họa thứ tự tham quan.</p>';
+ $('.intro').innerHTML=n?'<div class="meta">'+date(i)+' · '+d.points.length+' điểm dừng</div><h2>'+d.title+'</h2><p class="caption">Chọn điểm để xem chỉ đường. Giờ Singapore. Di chuyển ước tính. Lịch trường, khách mời và vé chờ xác nhận.</p>':'<div class="meta">9 NGÀY &nbsp; / &nbsp; 7 TRƯỜNG &nbsp; / &nbsp; 34 ĐIỂM DỪNG</div><h2>Lịch trình dự kiến</h2><p class="caption">Chọn ngày để xem lịch. Các chuyến thăm trường, giao lưu và suất diễn chờ xác nhận. Đường nét đứt minh họa thứ tự tham quan.</p>';
  days.forEach((item,k)=>{
  if(n&&k!==i)return;
  const c=colors[k+1],arr=item.points.map(xy);arr.forEach(pt=>bounds.extend(pt));
  L.polyline(arr,{color:c,dashArray:'6 7',opacity:n?.9:.6,weight:n?4:3,interactive:false}).addTo(lines);
  if(!n){
  let b=document.createElement('button');b.className='day';b.style.setProperty('--c',c);b.innerHTML='<div class="row"><span class="badge">'+(k+1)+'</span><div><div class="meta">'+date(k)+'</div><strong>'+item.title+'</strong><span class="route">'+short[k]+'</span></div></div>';b.onclick=()=>show(k+1);list.append(b);
- pin(item.points[[3,1,4,0,0,3,1][k]],k+1,c,b.onclick,short[k]);return
+ pin(item.points[item.anchor],k+1,c,b.onclick,short[k]);return
  }
  item.points.forEach((p,j)=>{
  let b=document.createElement('button');b.className='stop';b.innerHTML='<div class="row"><span class="badge">'+(j+1)+'</span><div><div class="meta">'+p.time+(p.gp?'<span class="tag">Global Perspective</span>':'')+'</div><strong>'+p.name+'</strong><span class="body">'+p.body+'</span>'+(p.note?'<span class="note">'+p.note+'</span>':'')+'</div></div>'+(p.move?'<span class="move">⋮ &nbsp; '+p.move+' phút</span>':'');
@@ -57,4 +57,5 @@ function spread(){
  })
 }
 map.on('moveend zoomend',spread);
-show(0);window.addEventListener('resize',fit);
+const fromHash=()=>{const n=Number(location.hash.slice(1));show(Number.isInteger(n)&&n>=0&&n<=days.length?n:0)};
+window.addEventListener('hashchange',fromHash);fromHash();window.addEventListener('resize',fit);
